@@ -1,4 +1,4 @@
 discord.py>=2.7.1
-mcp>=2.3.0
-openai>=3.69.1
-python-dotenv>=1.2.4
+mcp>=2.4.1
+openai>=3.76.1
+python-dotenv>=1.2.5
